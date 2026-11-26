@@ -1,0 +1,11 @@
+Erdos890OmegaLimsup (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (Erdos890OmegaFC/, LeanClassics/, Erdos890OmegaLimsup.lean, check.py,
+AxiomAudit.lean, PlantedSorry.lean, controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The statement of `erdos_890.variants.omega_limsup` in Erdos890OmegaFC/Main.lean is copied verbatim from
+google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/890.lean, commit ea8e3e19), Copyright The Formal
+Conjectures Authors, licensed under the Apache License, Version 2.0.
+
+Mathlib and the Lean toolchain packages are fetched at build time and are not included.
