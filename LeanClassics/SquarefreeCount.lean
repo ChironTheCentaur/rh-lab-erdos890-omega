@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Squarefree numbers: `#{n ≤ N squarefree} = 6N/π² + O(√N)`
@@ -239,3 +243,5 @@ theorem abs_card_squarefree_sub_le {N : ℕ} (hN : 1 ≤ N) :
     _ ≤ 5 * √(N : ℝ) := by linarith
 
 end LeanClassics.SquarefreeCount
+
+end

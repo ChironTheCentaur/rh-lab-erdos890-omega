@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: 'Maximal Order of the Distinct Prime Factors Function ω(n) (Erdős Problem #890)'
+  description: 'Complete Lean 4 / Mathlib formalization of the classical maximal-order theorem for the
+    distinct prime-factor counting function ω(n): limsup_{n→∞} ω(n) log(log n) / log n = 1 (Erdos890.erdos_890.variants.omega_limsup
+    in google-deepmind/formal-conjectures). The upper bound follows from ω(n)! ≤ n and Stirling''s inequality,
+    while the matching lower bound is realized along primorials using explicit Chebyshev bounds on θ(x)
+    and π(x).'
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11N37
+  - 11A25
+sources:
+- title: Some problems on the prime factors of consecutive integers
+  authors:
+  - Paul Erdős
+  - John L. Selfridge
+  type: paper
+  location: Illinois J. Math. 11 (1967), 428-430
+  relationship: formalizes
+  author_endorsement: n/a
+  note: 'Poses Erdős Problem #890 against the classical baseline limsup ω(n) log(log n) / log n = 1.'
+- title: An Introduction to the Theory of Numbers
+  authors:
+  - G. H. Hardy
+  - E. M. Wright
+  type: book
+  location: Oxford University Press (Section 22.10)
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Classical textbook proof of the maximal order of ω(n) via primorials.
+completeness:
+  scope: partial
+  note: Proves the solved classical variant erdos_890.variants.omega_limsup. Open parts (a) and (b) and
+    the Erdős–Selfridge liminf variant are not claimed in this entry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.35.0, Mathlib, verbatim statement-matching
+      audits against google-deepmind/formal-conjectures, and local axiom audits.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: local machine
+    prompting_notes: Combined factorial upper bound ω(n)! ≤ n with explicit Chebyshev bounds on primorials
+      and θ(x) from LeanClassics.
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
+    formalization, with automated statement-fidelity and axiom checks.
+fidelity:
+  divergences: None relative to FormalConjectures/ErdosProblems/890.lean; theorem statement matches verbatim.
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
+    cleanly under Lean 4.35.0, and audited with #print axioms.'
+alignment:
+  namespace: Erdos890
+  statements:
+  - source: 'Classical maximal order of ω(n) (Erdős #890 variant)'
+    lean: Erdos890.erdos_890.variants.omega_limsup
+    module: Palomar.Solution
+    status: proved
+    note: Delegates to Erdos890OmegaFC.erdos_890.variants.omega_limsup.
+acknowledgements: Built on Lean 4, Mathlib, and problem statements from google-deepmind/formal-conjectures
+  and erdosproblems.com.

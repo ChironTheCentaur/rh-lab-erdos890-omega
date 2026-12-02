@@ -1,4 +1,8 @@
-import LeanClassics.RatioSums
+module
+
+public import LeanClassics.RatioSums
+
+@[expose] public section
 
 /-!
 # Chebyshev's identity `∑_{d ≤ N} Λ(d) ⌊N/d⌋ = log N!`
@@ -85,3 +89,5 @@ theorem sub_one_le_sum_vonMangoldt_div {N : ℕ} (hN : 1 ≤ N) :
   exact le_of_mul_le_mul_left h3 hNr
 
 end LeanClassics.ChebyshevIdentity
+
+end

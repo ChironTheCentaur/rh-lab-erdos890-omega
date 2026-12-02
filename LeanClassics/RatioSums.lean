@@ -1,4 +1,8 @@
-import LeanClassics.SigmaSum
+module
+
+public import LeanClassics.SigmaSum
+
+@[expose] public section
 
 /-!
 # `∑_{n ≤ N} φ(n)/n = 6N/π² + O(log N)` and `∑_{n ≤ N} σ(n)/n = π²N/6 + O(log N)`
@@ -168,3 +172,5 @@ theorem abs_sum_sigma_div_sub_le {N : ℕ} (hN : 1 ≤ N) :
     _ = Real.log N + 2 := by ring
 
 end LeanClassics.RatioSums
+
+end

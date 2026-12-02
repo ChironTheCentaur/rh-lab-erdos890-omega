@@ -1,1 +1,3 @@
-import Erdos890OmegaFC
+module
+
+public import Erdos890OmegaFC

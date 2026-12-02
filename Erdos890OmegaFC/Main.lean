@@ -1,5 +1,9 @@
-import Mathlib
-import LeanClassics.RobinMertensExplicit
+module
+
+public import Mathlib
+public import LeanClassics.RobinMertensExplicit
+
+@[expose] public section
 
 /-!
 # Erdős 890, variant `omega_limsup`: `limsup ω(n) · log log n / log n = 1`, in formal-conjectures' wording
@@ -253,3 +257,5 @@ theorem erdos_890.variants.omega_limsup :
     exact absurd (lt_of_lt_of_le hq1 hle) (lt_irrefl _)
 
 end Erdos890OmegaFC
+
+end

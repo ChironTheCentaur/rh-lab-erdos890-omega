@@ -1,4 +1,8 @@
-import LeanClassics.SquarefreeCount
+module
+
+public import LeanClassics.SquarefreeCount
+
+@[expose] public section
 
 /-!
 # `∑_{n ≤ N} φ(n) = 3N²/π² + O(N log N)`
@@ -128,3 +132,5 @@ theorem abs_sum_totient_sub_le {N : ℕ} (hN : 1 ≤ N) :
     _ ≤ N * (Real.log N + 1) := by nlinarith
 
 end LeanClassics.TotientSum
+
+end

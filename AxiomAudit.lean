@@ -1,4 +1,8 @@
-import Erdos890OmegaLimsup
+module
+
+public import Erdos890OmegaLimsup
+
+@[expose] public section
 
 #print axioms Erdos890OmegaFC.omega_eq_card
 #print axioms Erdos890OmegaFC.factorial_card_le_prod
@@ -12,3 +16,5 @@ import Erdos890OmegaLimsup
 #print axioms Erdos890OmegaFC.g_primorial_ge
 #print axioms Erdos890OmegaFC.frequently_g_ge
 #print axioms Erdos890OmegaFC.erdos_890.variants.omega_limsup
+
+end

@@ -1,6 +1,10 @@
-import LeanClassics.ChebyshevIdentity
-import Mathlib.Analysis.SpecialFunctions.Stirling
-import Mathlib.NumberTheory.Chebyshev
+module
+
+public import LeanClassics.ChebyshevIdentity
+public import Mathlib.Analysis.SpecialFunctions.Stirling
+public import Mathlib.NumberTheory.Chebyshev
+
+@[expose] public section
 
 /-!
 # Explicit Mertens-type bounds for the primorial bound (rung R2, session 2)
@@ -154,3 +158,5 @@ theorem theta_ge_third {n : ℕ} (hn : 2000 ≤ n) : (n : ℝ) / 3 ≤ Chebyshev
   linarith
 
 end LeanClassics.RobinMertensExplicit
+
+end

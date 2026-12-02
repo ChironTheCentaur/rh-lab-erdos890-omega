@@ -1,4 +1,8 @@
-import LeanClassics.TotientSum
+module
+
+public import LeanClassics.TotientSum
+
+@[expose] public section
 
 /-!
 # `∑_{n ≤ N} σ(n) = π²N²/12 + O(N log N)`
@@ -117,3 +121,5 @@ theorem abs_sum_sigma_one_sub_le {N : ℕ} (hN : 1 ≤ N) :
     _ ≤ N * (Real.log N + 1) := by nlinarith
 
 end LeanClassics.SigmaSum
+
+end
