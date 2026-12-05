@@ -25,9 +25,10 @@ sources:
   - John L. Selfridge
   type: paper
   location: Illinois J. Math. 11 (1967), 428-430
-  relationship: formalizes
+  relationship: background
   author_endorsement: n/a
-  note: 'Poses Erdős Problem #890 against the classical baseline limsup ω(n) log(log n) / log n = 1.'
+  note: 'Poses Erdős Problem #890 against the classical maximal-order baseline limsup ω(n) log(log n)
+    / log n = 1.'
 - title: An Introduction to the Theory of Numbers
   authors:
   - G. H. Hardy
@@ -63,13 +64,14 @@ automation:
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
     formalization, with automated statement-fidelity and axiom checks.
 fidelity:
-  divergences: None relative to FormalConjectures/ErdosProblems/890.lean; theorem statement matches verbatim.
+  divergences: None relative to FormalConjectures/ErdosProblems/890.lean at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8;
+    theorem statement matches verbatim.
 review:
   status: self-assessed
   reviewers:
   - Skyler Niedzielski
-  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
-    cleanly under Lean 4.35.0, and audited with #print axioms.'
+  notes: 'Target theorem checked verbatim against google-deepmind/formal-conjectures at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8,
+    compiled cleanly under Lean 4.35.0, and audited with #print axioms.'
 alignment:
   namespace: Erdos890
   statements:
@@ -80,3 +82,7 @@ alignment:
     note: Delegates to Erdos890OmegaFC.erdos_890.variants.omega_limsup.
 acknowledgements: Built on Lean 4, Mathlib, and problem statements from google-deepmind/formal-conjectures
   and erdosproblems.com.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/ErdosProblems/890.lean
+  relationship: builds-on
+  note: Reproduces `Erdos890.erdos_890.variants.omega_limsup` verbatim.
